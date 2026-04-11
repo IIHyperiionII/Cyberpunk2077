@@ -17,8 +17,8 @@ This mod prevents the game from automatically tracking the next available quest 
 ## Requirements
 * [redscript](https://github.com/jac3km4/redscript)
 
-## Installation
-1. Download the ZIP file for the specific mod you want from the Releases page.
+## Installation 
+1. Download the ZIP file for the specific mod you want from the [Releases](https://github.com/IIHyperiionII/Cyberpunk2077/releases) page.
 2. Copy the `r6` folder from the ZIP to your main game directory (e.g., `D:/SteamLibrary/steamapps/common/Cyberpunk 2077/`).
 3. If an `r6` folder already exists, just copy it in anyway; it will merge automatically and place the files correctly.
 4. Redscript will automatically compile the scripts when the game starts.
